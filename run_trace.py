@@ -16,11 +16,6 @@ Run the paper's 1,000-call protocol on one oracle::
 
     python run_trace.py --oracle qed --out results_repro
 
-Note: the surrogate has changed since the bundled results/ were generated (it now
-uses fragprints + qLogExpectedImprovement, previously binary ECFP + qEI), so a run
-measures the current configuration rather than reproducing the bundled curves. The
-oracles, budget, initial data and trust-region controller are unchanged.
-
 Reproduce all eight oracles::
 
     python run_trace.py --oracle all --out results_repro
